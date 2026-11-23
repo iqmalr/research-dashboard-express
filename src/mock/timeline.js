@@ -130,4 +130,4 @@ function getWindow(tl, range) {
 
 const sum = (tl, idxs, key) => idxs.reduce((s, i) => s + tl.days[i][key], 0);
 
-module.exports = { getTimeline, getWindow, sum, dayActivity, iso, DAY, RANGE_DAYS, KIND_PRICE, CREDITS_PER_PACK, PLANS };
+module.exports = { getTimeline, getWindow, sum, dayActivity, iso, DAY, EPOCH, RANGE_DAYS, KIND_PRICE, CREDITS_PER_PACK, PLANS };
