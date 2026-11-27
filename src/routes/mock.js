@@ -6,6 +6,8 @@ const users = require('../mock/generators/users');
 const revenue = require('../mock/generators/revenue');
 const content = require('../mock/generators/content');
 const cms = require('../mock/generators/cms');
+const overview = require('../mock/generators/overview');
+const usersTable = require('../mock/generators/usersTable');
 
 router.use(mockAuth);
 
@@ -24,5 +26,7 @@ router.get('/v2/stats/users', makeHandler(users));
 router.get('/v2/stats/revenue', makeHandler(revenue));
 router.get('/v2/stats/content', makeHandler(content));
 router.get('/v2/stats/cms', makeHandler(cms));
+router.get('/v2/stats/overview', makeHandler(overview));
+router.get('/v2/stats/users-table', makeHandler(usersTable));
 
 module.exports = router;
